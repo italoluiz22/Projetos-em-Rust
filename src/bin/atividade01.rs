@@ -3,8 +3,8 @@ use std::io::{self, Read, stdin};
 
 
 fn main(){
-    let mut entrada01 = String::new();
-    let mut entrada02 = String::new();
+    let mut entrada01: String = String::new();
+    let mut entrada02: String = String::new();
 
     println!("Digite o primeiro valor");
     io::stdin()
